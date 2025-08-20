@@ -1,0 +1,373 @@
+* {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color:#000000A6;
+}
+
+a:hover {
+    color: #000000 !important;
+}
+
+:root {
+    --main-color:#4CAF4F;
+    --secondary-color:#4D4D4D;
+}
+
+/* ? Utility Class */
+
+.same {
+    background-color: var(--main-color);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 4px;
+    border: none;
+}
+
+.same:hover {
+    background-color:#62af65;
+}
+
+/* ------------- Header Section ---------- */
+.header {
+    min-height:60px;
+    padding-block: 10px;
+}
+
+.logo-sec {
+    width: 25%;
+    column-gap:3px !important;
+}
+
+.logo-sec h1{
+    font-size: 32px;
+    font-weight: bold;
+    color: #263638;
+}
+
+.nav-links {
+    width: 55%;
+}
+
+.navigation {
+    column-gap: 25px;
+}
+
+.color {
+    color:#000000;
+}
+
+.header-button {
+    width: 20%;
+}
+
+.login {
+    background-color: white;
+    color: var(--main-color);
+    border: 1px solid var(--main-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.login:hover {
+    background-color: var(--main-color);
+    color: #ffffff;
+}
+
+.display-mode {
+    font-size:32px;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    display: none;
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+/* ? ----------- Hero Section ---------- */
+
+.hero-sec {
+    column-gap: 80px;
+}
+
+.hero-sec-box-one {
+    width: 45%;
+    margin-left: 20px;
+}
+
+.hero-sec-box-one h1 {
+   font-size: 42px;
+   color: var(--secondary-color); 
+}
+
+.hero-sec-box-two {
+    width: 50%;
+}
+
+.color-change {
+    color: var(--main-color);
+}
+
+.register {
+    font-size: 20px;
+    padding:8px 14px;
+    border-radius: 6px;
+    width:120px;
+}
+
+/* ? ------ Client Section ------ */
+.client-sec {
+    min-height: 270px;
+}
+
+.client-content-sec h2{
+    font-size: 40px;
+    color: var(--secondary-color);
+}
+
+.icon-sec img {
+    width: 48px;
+    height: 48px;
+}
+
+/* ? -------- sub-content-sec --------- */
+
+.sub-content-sec {
+    width: 100%;
+}
+
+.sub-content-container h2 {
+    color: var(--secondary-color);
+    font-size: 40px;
+    font-weight: bold;
+    width: 55%;
+    text-align: center;
+    line-height: 60px;
+}
+
+/* ? ------ card-sec -------- */
+
+.card-container {
+    width: 95%;
+    column-gap: 50px !important;
+}
+
+.card {
+    width:30%;
+    padding: 8px 12px;
+    border: none;
+}
+
+.card-3 {
+    width: 32%;
+}
+
+.card img {
+    margin-inline:auto;
+}
+
+.card-container h2 {
+    font-size: 30px;
+    font-weight:bold;
+    color: var(--secondary-color);
+    text-align: center;
+    padding-block:6px;
+}
+
+.card-container p{
+    margin-inline:auto !important;
+}
+
+/* ? ------ Sec-one --- */
+.sec-one-box-two h2 {
+    color: var(--secondary-color);
+    font-size: 38px;
+    font-weight: bold;
+    line-height: 53px;
+    margin-top: 20px;
+    width:85%;
+}
+
+/* ? ---- Sec-two ---- */
+.sec-two {
+    border: 2px solid red;
+    height: 300px;
+}
+
+.sec-two-box-1 {
+    width: 48%;
+}
+
+.sec-two-box-1 h2 {
+    font-size: 38px !important;
+    font-weight:bold;
+    color: var(--secondary-color);
+    width: 80%;
+    line-height:55px;
+}
+
+.sec-two-box-2 {
+    width: 50%;
+    border: 2px solid red;
+}
+
+.sec-two h2{
+   color: var(--secondary-color);
+   font-size: 36px;
+   font-weight: bold;
+}
+
+.sec-two-box-2 h2 {
+    margin-left: 50px;
+}
+.sec-two-box-2 p {
+    margin-left: 50px;
+}
+.amount-con-1 {
+    border: 2px solid purple;
+}
+
+.amount {
+    width: 50%;
+}
+
+.amount-con-2 {
+    border: 2px solid purple;
+}
+
+/* ? ---- Section Three ---- */
+
+/* .sec-three {
+    border: 2px solid purple;
+} */
+
+.sec-three-box-one {
+    width:48%;
+}
+
+.sec-three-box-two {
+    width:43%;
+}
+.sec-three-box-two h2 {
+    color: var(--secondary-color);
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 52px;
+}
+
+
+
+
+@media screen and (max-width:992px){
+  .nav-links {
+    display: none;
+  }  
+  .header-button button{
+    display: none;
+  }
+  .display-mode {
+    display: block;
+  }
+
+  .hero-sec-box-one {
+    width:70%;
+    justify-content:flex-start !important;
+    margin-top: 60px;
+    margin-inline:auto;
+    min-height:250px;
+  }
+
+  .hero-sec-box-two {
+    width: 75%;
+    margin-inline:auto;
+    align-items: flex-start !important;
+  }
+
+  .card {
+    width: 100%;
+    margin-inline: auto !important;
+  }
+
+  .sub-content-container h2 {
+    width: 90%;
+  }
+
+  .sec-one-box-two {
+    margin-left: 10px;
+    display: block;
+  }
+  
+  .sec-one-box-two {
+     margin-inline: 50px;
+   }
+
+   .sec-three {
+     display: block !important;
+   }
+
+   .sec-three-box-one {
+      width: 100%;
+      display: flex;
+      justify-content:center;
+   }
+
+   .sec-three-box-two {
+        width: 80%;
+        margin-left: 40px;
+        margin-top: 20px;
+   }
+}
+
+@media screen and (max-width:768px) {
+   .hero-sec-box-one {
+    width: 90%;
+   } 
+   .sec-one-box-two {
+     margin-inline: 30px;
+   }
+
+   .sec-three-box-two {
+        margin-left:10px;
+        margin-top: 60px;
+        width:90%;
+   }
+   
+}
+
+@media screen and (max-width:470px) {
+    .hero-sec-box-two img {
+        height: 380px;
+        width:295px;      
+    }
+    .icon-sec img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .sub-content-container h2 {
+        font-size: 36px;
+    }
+
+    .client-sec {
+        min-height:230px;
+    }
+
+    .icon-display {
+        display: none;
+    }
+
+    .sec-one-box-two h2 {
+        font-size: 34px;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+}
+
+
